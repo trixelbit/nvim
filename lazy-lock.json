@@ -1,0 +1,5 @@
+{
+  "lazy.nvim": { "branch": "main", "commit": "1ea3c4085785f460fb0e46d2fe1ee895f5f9e7c1" },
+  "peek.nvim": { "branch": "master", "commit": "5820d937d5414baea5f586dc2a3d912a74636e5b" },
+  "roslyn.nvim": { "branch": "main", "commit": "bf09b1a337cc1b09cc3ffbb5f3b7904e227cfa88" }
+}
